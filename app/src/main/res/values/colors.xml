@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Premium Brand Colors -->
+    <color name="colorPrimary">#8B5CF6</color>
+    <color name="colorPrimaryDark">#6366F1</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="colorAccent">#6366F1</color>
+    <color name="colorAccentDark">#4F46E5</color>
+
+    <!-- Physical Surfaces (Warm Grays) -->
+    <color name="background">#0B0C15</color>
+    <color name="surface">#131520</color>
+    
+    <!-- Required Legacy Keys for Layouts -->
+    <color name="card_background">#131520</color>
+    <color name="card_elevated">#1E293B</color>
+    <color name="input_border">#1E293B</color>
+    <color name="divider">#1E293B</color>
+    <color name="sos_color">#EF4444</color>
+    <color name="sos_active">#DC2626</color>
+
+    <!-- Shadow Palette for Depth -->
+    <color name="card_shadow_outer">#1A000000</color>
+    <color name="card_shadow_inner">#0D000000</color>
+    <color name="card_glow">#408B5CF6</color>
+
+    <!-- Text -->
+    <color name="primary_text_color">#FFFFFF</color>
+    <color name="secondary_text_color">#94A3B8</color>
+    <color name="success">#10B981</color>
+    <color name="danger">#EF4444</color>
+    <color name="danger_light">#2D1A1A</color>
+    <color name="icon_bg">#1E1B4B</color>
+</resources>

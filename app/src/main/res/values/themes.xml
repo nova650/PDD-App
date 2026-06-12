@@ -1,0 +1,63 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Main Theme - Premium Dark Theme -->
+    <style name="Theme.HappyTravels" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccentDark</item>
+        
+        <!-- Ensures Search Screen header is Dark/Purple -->
+        <item name="colorSurface">@color/colorPrimary</item>
+        <item name="colorOnSurface">@color/on_primary</item>
+
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColor">@color/primary_text_color</item>
+        
+        <!-- Theme dialogs -->
+        <item name="alertDialogTheme">@style/CustomDialogTheme</item>
+        <item name="materialAlertDialogTheme">@style/CustomDialogTheme</item>
+        
+        <!-- Prevent search screen from overlapping camera notch area on Android 15 -->
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
+    </style>
+
+    <style name="CustomNoActionBarTheme" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorSurface">@color/colorPrimary</item>
+        <item name="colorOnSurface">@color/on_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColor">@color/primary_text_color</item>
+        
+        <!-- Theme dialogs -->
+        <item name="alertDialogTheme">@style/CustomDialogTheme</item>
+        <item name="materialAlertDialogTheme">@style/CustomDialogTheme</item>
+    </style>
+
+    <style name="CustomToolbarStyle">
+        <item name="android:textColorPrimary">@color/on_primary</item>
+        <item name="android:colorControlNormal">@color/on_primary</item>
+        <item name="titleTextColor">@color/on_primary</item>
+    </style>
+
+    <!-- Custom Dialog Theme matching application style -->
+    <style name="CustomDialogTheme" parent="Theme.MaterialComponents.Dialog.Alert">
+        <item name="android:background">@color/surface</item>
+        <item name="android:textColorPrimary">@color/primary_text_color</item>
+        <item name="android:textColorSecondary">@color/secondary_text_color</item>
+        <item name="buttonBarPositiveButtonStyle">@style/DialogPositiveButtonStyle</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DialogNegativeButtonStyle</item>
+    </style>
+
+    <style name="DialogPositiveButtonStyle" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+    </style>
+
+    <style name="DialogNegativeButtonStyle" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/secondary_text_color</item>
+    </style>
+</resources>
